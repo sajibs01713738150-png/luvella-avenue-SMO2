@@ -2,7 +2,7 @@ const products = [
     {
         id: 101,
         name: "Navy Blue Hello Kitty Premium Hoodie",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 499,
         oldPrice: 750,
@@ -12,7 +12,7 @@ const products = [
      {
         id: 102,
         name:"Premium Ribbed High Neck Sweater" ,
-        category:  "ব্যাগ ও ফ্যাশন",
+        category:  "Bags & Fashion",
         isSpecialOffer:true,
         price: 370,
         oldPrice: 650,
@@ -22,7 +22,7 @@ const products = [
     {
         id: 103,
         name: " Premium Ribbed High Neck Sweater",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 370,
         oldPrice: 650,
@@ -32,7 +32,7 @@ const products = [
 {
         id: 104,
         name:"Premium Ladies Winter Shawl",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer:true, 
         price: 630,
         oldPrice:900,
@@ -42,7 +42,7 @@ const products = [
 {
         id: 105,
         name:"Premium Ladies Winter Shawl",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 630,
         oldPrice: 900,
@@ -52,7 +52,7 @@ const products = [
 {
         id: 106,
         name:"Premium Ladies Winter Shawl " ,
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 630,
         oldPrice: 900,
@@ -63,7 +63,7 @@ const products = [
 {
         id: 107,
         name:"Ladies Stylish Premium Hoodie" ,
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 490,
         oldPrice: 750,
@@ -73,7 +73,7 @@ const products = [
 {
         id: 108,
         name:"Gents Hoodie for Winter",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price:460,
         oldPrice:750,
@@ -83,7 +83,7 @@ const products = [
 {
         id: 109,
         name:"Ladies Stylish Premium Hoodie" ,
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 490,
         oldPrice:700,
@@ -93,7 +93,7 @@ const products = [
  {
         id: 110,
         name:"Elegant Stylish Baby Hoodie Set", 
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 490,
         oldPrice:650, 
@@ -103,7 +103,7 @@ const products = [
      {
         id: 111,
         name:"Kids Stylish Hoodie" ,
-        category:  "ব্যাগ ও ফ্যাশন",
+        category:  "Bags & Fashion",
         isSpecialOffer: true,
         price: 390,
         oldPrice:600, 
@@ -114,7 +114,7 @@ const products = [
  {
         id: 112,
         name:"Trendy Stylish Ladies Hoodie",
-        category:  "ব্যাগ ও ফ্যাশন",
+        category:  "Bags & Fashion",
         isSpecialOffer: true,
         price:470,
         oldPrice:650, 
@@ -124,7 +124,7 @@ const products = [
     {
         id: 113,
         name:"Ladies Stylish Denim Jacket" ,
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 690,
         oldPrice:950,
@@ -135,7 +135,7 @@ const products = [
 {
         id: 114,
         name:"Trendy Stylish Ladies Hoodie", 
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price:420,
         oldPrice:700, 
@@ -146,7 +146,7 @@ const products = [
 {
         id: 115,
         name:"Stylish Kids Hoodie Set",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 490,
         oldPrice:750, 
@@ -157,7 +157,7 @@ const products = [
 {
         id: 116,
         name:"Western Co-ord Set",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price:549, 
         oldPrice:750, 
@@ -167,7 +167,7 @@ const products = [
 {
         id: 117,
         name: "Elegant Stylish Baby Hoodie Set",
-        category:"ব্যাগ ও ফ্যাশন", 
+        category:"Bags & Fashion", 
         isSpecialOffer: true,
         price:490, 
         oldPrice:720, 
@@ -177,7 +177,7 @@ const products = [
     {
         id: 118,
         name:"Ladies Sherpa Hoddie",
-        category: "ব্যাগ ও ফ্যাশন", 
+        category: "Bags & Fashion", 
         isSpecialOffer: true,
         price: 650,
         oldPrice:1000, 
@@ -188,7 +188,7 @@ const products = [
     {
         id: 119,
         name:"Ladies Sherpa Hoddie" ,
-        category:"ব্যাগ ও ফ্যাশন", 
+        category:"Bags & Fashion", 
         isSpecialOffer: true,
         price:650,
         oldPrice:1000,
@@ -200,7 +200,7 @@ const products = [
     {
         id: 120,
         name:"Ladies Sherpa Hoddie",
-        category:"ব্যাগ ও ফ্যাশন", 
+        category:"Bags & Fashion", 
         isSpecialOffer: true,
         price: 650,
         oldPrice:1000, 
@@ -211,7 +211,7 @@ const products = [
      {
         id: 121,
         name: "Gents Hoodie for Winter",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 490,
         oldPrice: 750,
@@ -221,7 +221,7 @@ const products = [
      {
         id: 122,
         name:"Polyester Full Slevee T-Shirt For Mens" ,
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 170,
         oldPrice: 350,
@@ -233,7 +233,7 @@ const products = [
  {
         id: 123,
         name:"Gent's Sweetshirt" ,
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 370,
         oldPrice: 550,
@@ -245,7 +245,7 @@ const products = [
  {
         id: 124,
         name:"premium quality winter hoodies for men's",
-        category: "ব্যাগ ও ফ্যাশন",
+        category: "Bags & Fashion",
         isSpecialOffer: true,
         price: 540,
         oldPrice: 750,
@@ -256,7 +256,7 @@ const products = [
  {
         id: 125,
         name: "premium quality winter hoodies for men's",
-        category:"ব্যাগ ও ফ্যাশন", 
+        category:"Bags & Fashion", 
         isSpecialOffer: true,
         price: 520,
         oldPrice:800, 
@@ -266,7 +266,7 @@ const products = [
  {
         id: 126,
         name: "premium quality winter hoodies for men's",
-        category: "ব্যাগ ও ফ্যাশন", 
+        category: "Bags & Fashion", 
         isSpecialOffer: true,
         price: 520,
         oldPrice:800, 
@@ -276,7 +276,7 @@ const products = [
  {
         id: 127,
         name: "Stylish Design Winter Hoodie",
-        category: "ব্যাগ ও ফ্যাশন", 
+        category: "Bags & Fashion", 
         isSpecialOffer: true,
         price: 499,
         oldPrice: 800,
@@ -287,7 +287,7 @@ const products = [
  {
         id: 128,
         name: "Stylish Padding Jacket",
-        category: "ব্যাগ ও ফ্যাশন", 
+        category: "Bags & Fashion", 
         isSpecialOffer: true,
         price:820, 
         oldPrice:1200, 
